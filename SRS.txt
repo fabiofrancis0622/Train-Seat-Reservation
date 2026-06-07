@@ -1,0 +1,12 @@
+SRS
+
+Introduction
+
+Purpose
+
+Scope
+
+Functional Requirements
+Non-Functional Requirements
+
+Acceptance Criteria
